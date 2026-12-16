@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use JustMix, please cite it as below and also cite PLIP, whose detection rules JustMix's default thresholds follow."
+title: "JustMix: multi-ligand protein–ligand interaction analysis"
+version: 1.1.0
+authors:
+  - name: "JustAce"
+license: MIT
+repository-code: "https://github.com/JustAce/JustMix"
